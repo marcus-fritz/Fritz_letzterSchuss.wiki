@@ -1,0 +1,1 @@
+Abb.: Leonardo da Vinci: Mona Lisa (La Joconde)1 1503-1505, Portrait, Öl auf Holz, 77 cm x 53 cm, Musée du Louvre, Paris
