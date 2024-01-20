@@ -1,0 +1,1 @@
+![Fritz](Doc_letztePatrone/Fritz.jpg)
